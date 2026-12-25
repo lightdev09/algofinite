@@ -1,0 +1,26 @@
+# CMake build outputs
+build/
+out/
+CMakeUserPresets.json
+compile_commands.json
+
+# Compiled binaries and objects
+*.o
+*.obj
+*.exe
+*.out
+*.pdb
+*.ilk
+*.dSYM/
+
+# IDE and editor files
+.vs/
+.vscode/
+.idea/
+.cache/
+*.swp
+*~
+
+# OS files
+.DS_Store
+Thumbs.db
